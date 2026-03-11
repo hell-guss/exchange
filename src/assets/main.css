@@ -1,0 +1,30 @@
+.table-glass {
+  background: rgba(255, 255, 255, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 16px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.table-glass .table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+}
+
+.table-glass .table th,
+.table-glass .table td {
+  padding: 7px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.table-glass .table thead {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  font-weight: 600;
+}
+
+.table-glass .table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.08);
+}
